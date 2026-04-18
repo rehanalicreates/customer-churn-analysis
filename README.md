@@ -68,6 +68,6 @@ python 7_insights.py
 
 ```
 
-👤 Author
-Rehan Ali — Data Analyst
-GitHub
+## 👤 Author
+**Rehan Ali** — Data Analyst
+[GitHub](https://github.com/rehanalicreates)
